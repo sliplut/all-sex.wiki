@@ -65,7 +65,7 @@ Deseja melhorar; <input type="radio" name="vt_sexo" value="Verdadeiro" >sim;<inp
 
 
 ...</th>
-<tr><th><B>Tipo de corpo</B><SELECT NAME="Quer começar o game of bible, como;">
+<tr><th><B>Tipo de corpo:</B><SELECT NAME="Quer começar o game of bible, como;">
 
 
 <OPTION>magro
