@@ -15,3 +15,8 @@ Pessoas com Doenças Sexualmente transmissíveis e o sexo
 Resolver o seu passado com outra pessoa
 No seu pior momento, você pode conseguir o melhor sexo
 A excitação da mulher pode se igualar ao do homem
+O dilema se o sexo está muito ou pouco
+Histórias
+Conclusão
+Todo adulto admitiria que sexo demais é ruim
+
