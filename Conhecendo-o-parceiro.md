@@ -24,7 +24,7 @@ Com quantas pessoas deseja ficar?
 Analise corporal?
 nome &nbsp;
                     <select name='Pais de origem'>
-<OPTION>escolha
+<OPTION>escolha;
 <OPTION>Esquizoid
 <OPTION>Oral 
 <Option>Psicopata
