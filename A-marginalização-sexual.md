@@ -23,6 +23,13 @@ Não! É pela falta de dinheiro.
 Pela vontade de fazer um sexo melhor.
 Pela vontade de encontrar alguém importante pra ela, que frequenta.
 
+Necessariamente a prostituta, 
+ou o traficante não tem dinheiro, 
+ou quer escravizar outros?
+Não!
+Não necessariamente!
+Tem muitas que tem muito dinheiro e não esta nem ai pro pobre.
+
 Eu não gosto do foco no sexo antes de se conhecer.
 Eu gosto de primeiro termos objetivos em comuns.
 Por mais que as vontades sexuais aparecem em mim,
