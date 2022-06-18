@@ -3,6 +3,7 @@ Mas todos nós também podemos ser bons profissionais.
 O fato é que é muito difícil você se dedicar a profissão sexual.
 No caso das mulheres, tem muita mulher que está no ramo.
 No caso dos homens, a maioria se dão muito rápido.
+Fora pra ter um local, e o preservar é complicadíssimo. 
 
 Eu amo funk
 Mas também amo estudar!
