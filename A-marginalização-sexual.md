@@ -30,6 +30,10 @@ Não!
 Não necessariamente!
 Tem muitas que tem muito dinheiro e não esta nem ai pro pobre.
 
+Mas também existem muitas cafetinas 
+e traficantes 
+que dão uma baita de uma força pro pobre.
+
 Eu não gosto do foco no sexo antes de se conhecer.
 Eu gosto de primeiro termos objetivos em comuns.
 Por mais que as vontades sexuais aparecem em mim,
