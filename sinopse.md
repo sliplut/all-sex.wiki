@@ -17,6 +17,7 @@ No seu pior momento, você pode conseguir o melhor sexo.
 A excitação da mulher pode se igualar ao do homem.
 O dilema se o sexo está muito ou pouco.
 Todo adulto admitiria que sexo demais é ruim.
+A marginalização sexual
 Histórias;
 Conclusões;
 
